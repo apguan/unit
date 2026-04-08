@@ -8,8 +8,8 @@ export function formatDistanceToNow(timestampMs: number): string {
 
   const seconds = Math.floor(absDiff / 1000);
   const minutes = Math.floor(seconds / 60);
-  const hours   = Math.floor(minutes / 60);
-  const days    = Math.floor(hours   / 24);
+  const hours = Math.floor(minutes / 60);
+  const days = Math.floor(hours / 24);
 
   let label: string;
   if (days > 0)         label = `${days}d`;
